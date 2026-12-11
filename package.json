@@ -1,0 +1,13 @@
+{
+  "name": "dronemeta-server",
+  "version": "1.0.0",
+  "description": "DroneMeta Game - hafif WebSocket oda sunucusu (Render 512 MB uyumlu)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/smoke.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": { "ws": "^8.18.0" },
+  "license": "MIT"
+}
