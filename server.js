@@ -86,7 +86,8 @@ function startRoom(room) {
   room.state = 'playing';
   room.startedAt = Date.now();
   room.host = [...room.players.keys()][0];
-  const bots = 0;   // çok oyunculu modda bot yok
+  const FILL_TO = 6;   // odayı bu sayıya kadar yapay zeka pilotlarla doldur; gerçek oyuncu geldikçe bot sayısı azalır
+  const bots = Math.max(0, FILL_TO - room.players.size);
   broadcast(room, {
     t: 'start', seed: room.seed, host: room.host, bots,
     inMs: START_DELAY_MS, players: playerList(room)
